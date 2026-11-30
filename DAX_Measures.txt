@@ -1,0 +1,10 @@
+-- Create these measures in Power BI after loading student_results.csv
+Total Attempts = COUNTROWS(StudentResults)
+Unique Students = DISTINCTCOUNT(StudentResults[StudentID])
+Average Marks = AVERAGE(StudentResults[Marks])
+Pass Count = CALCULATE(COUNTROWS(StudentResults), StudentResults[Result] = "Pass")
+Fail Count = CALCULATE(COUNTROWS(StudentResults), StudentResults[Result] = "Fail")
+Pass Rate % = DIVIDE([Pass Count], [Total Attempts], 0)
+Average Attendance % = AVERAGE(StudentResults[AttendancePct])
+Distinction Count = CALCULATE(COUNTROWS(StudentResults), StudentResults[Marks] >= 75)
+Students At Risk = CALCULATE(DISTINCTCOUNT(StudentResults[StudentID]), StudentResults[Marks] < 50 || StudentResults[AttendancePct] < 75)

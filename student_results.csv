@@ -1,0 +1,601 @@
+StudentID,StudentName,Gender,Department,Semester,Subject,ExamYear,AttendancePct,InternalMarks,Marks,MaxMarks,Result,Grade,Percentage
+STU0001,Rohan Pawar,Male,BCA,4,Computer Networks,2026,90.3,10,81,100,Pass,A+,81.0
+STU0002,Arjun Mishra,Female,B.Com,6,Business Law,2024,91.7,16,80,100,Pass,A+,80.0
+STU0003,Divya Gowda,Male,BBA,6,Principles of Management,2026,91.7,15,69,100,Pass,B,69.0
+STU0004,Divya Shetty,Male,BCA,5,Programming in C,2026,87.9,17,73,100,Pass,A,73.0
+STU0005,Aditya Desai,Female,BBA,6,Marketing,2026,88.8,16,84,100,Pass,A+,84.0
+STU0006,Arjun Mishra,Female,BBA,1,Entrepreneurship,2025,69.1,14,72,100,Pass,A,72.0
+STU0007,Kiran Naik,Male,BCA,4,Programming in C,2026,89.5,17,70,100,Pass,A,70.0
+STU0008,Aditya Desai,Male,BBA,4,Business Communication,2026,79.0,13,86,100,Pass,A+,86.0
+STU0009,Sneha Desai,Female,BCA,4,Computer Networks,2025,89.8,15,79,100,Pass,A,79.0
+STU0010,Arjun Naik,Male,MBA,1,Financial Management,2026,71.9,16,72,100,Pass,A,72.0
+STU0011,Ananya Patil,Male,BCA,3,Computer Networks,2025,87.0,15,60,100,Pass,B,60.0
+STU0012,Rahul Gowda,Female,B.Com,6,Business Law,2026,87.3,18,74,100,Pass,A,74.0
+STU0013,Kavya Shetty,Female,BBA,6,Principles of Management,2026,67.5,17,51,100,Pass,C,51.0
+STU0014,Kavya Kumar,Female,BCA,2,Python,2024,71.7,13,63,100,Pass,B,63.0
+STU0015,Kavya Shetty,Female,B.Com,5,Business Law,2026,75.5,16,47,100,Pass,P,47.0
+STU0016,Rahul Desai,Female,BCA,1,Python,2024,70.7,17,67,100,Pass,B,67.0
+STU0017,Kavya Gowda,Male,B.Com,2,Business Law,2024,75.0,15,54,100,Pass,C,54.0
+STU0018,Aditya Desai,Male,MBA,3,Marketing Management,2025,85.4,22,79,100,Pass,A,79.0
+STU0019,Vikram Sharma,Male,BBA,5,Marketing,2026,73.1,14,60,100,Pass,B,60.0
+STU0020,Divya Shetty,Male,B.Com,2,Business Law,2024,63.6,16,57,100,Pass,C,57.0
+STU0021,Vikram Mishra,Male,MBA,6,Financial Management,2025,71.4,22,56,100,Pass,C,56.0
+STU0022,Rahul Patil,Female,MBA,4,Financial Management,2025,80.3,14,67,100,Pass,B,67.0
+STU0023,Ananya Joshi,Female,MBA,1,Business Analytics,2026,99.4,16,73,100,Pass,A,73.0
+STU0024,Aarav Pawar,Female,BCA,3,Database Management,2024,86.7,17,88,100,Pass,A+,88.0
+STU0025,Vikram Reddy,Male,BCA,6,Programming in C,2026,77.8,13,86,100,Pass,A+,86.0
+STU0026,Aarav Shetty,Female,BBA,3,Principles of Management,2025,85.7,16,87,100,Pass,A+,87.0
+STU0027,Ananya Shetty,Female,BCA,5,Computer Networks,2024,72.3,19,61,100,Pass,B,61.0
+STU0028,Sneha Pawar,Female,MBA,1,Financial Management,2026,78.4,18,80,100,Pass,A+,80.0
+STU0029,Divya Desai,Male,B.Com,4,Business Law,2025,83.9,16,54,100,Pass,C,54.0
+STU0030,Aditya Patil,Male,MBA,5,Business Analytics,2026,65.9,17,56,100,Pass,C,56.0
+STU0031,Ananya Naik,Male,B.Com,3,Business Law,2025,70.3,13,58,100,Pass,C,58.0
+STU0032,Sanjay Sharma,Male,B.Com,2,Business Economics,2024,69.9,25,89,100,Pass,A+,89.0
+STU0033,Rahul Reddy,Female,BCA,2,Database Management,2024,79.3,17,77,100,Pass,A,77.0
+STU0034,Rohan Shetty,Female,B.Com,5,Financial Accounting,2025,84.6,17,61,100,Pass,B,61.0
+STU0035,Priya Kulkarni,Male,BBA,5,Entrepreneurship,2025,74.1,16,70,100,Pass,A,70.0
+STU0036,Ananya Sharma,Male,B.Com,1,Business Economics,2024,84.9,20,54,100,Pass,C,54.0
+STU0037,Aditya Naik,Male,BCA,5,Web Technology,2024,69.8,17,59,100,Pass,C,59.0
+STU0038,Aditya Naik,Female,BBA,2,Business Communication,2024,98.2,15,38,100,Pass,P,38.0
+STU0039,Divya Reddy,Female,BBA,1,Business Communication,2026,100.0,19,51,100,Pass,C,51.0
+STU0040,Kavya Joshi,Male,B.Com,5,Taxation,2026,88.4,20,91,100,Pass,O,91.0
+STU0041,Aarav Kulkarni,Male,BCA,4,Computer Networks,2026,82.7,19,59,100,Pass,C,59.0
+STU0042,Rohan Pawar,Female,B.Com,6,Corporate Accounting,2026,90.3,18,93,100,Pass,O,93.0
+STU0043,Ananya Reddy,Male,BCA,3,Computer Networks,2024,89.0,13,60,100,Pass,B,60.0
+STU0044,Aditya Joshi,Male,BCA,2,Programming in C,2026,94.7,9,78,100,Pass,A,78.0
+STU0045,Divya Patil,Male,BBA,2,Business Communication,2025,75.5,11,74,100,Pass,A,74.0
+STU0046,Aditya Reddy,Female,BCA,2,Python,2025,93.8,17,73,100,Pass,A,73.0
+STU0047,Rahul Shetty,Male,B.Com,6,Financial Accounting,2026,93.0,16,56,100,Pass,C,56.0
+STU0048,Nisha Pawar,Female,BCA,4,Computer Networks,2026,82.1,19,85,100,Pass,A+,85.0
+STU0049,Ananya Desai,Male,BCA,1,Programming in C,2025,99.6,16,65,100,Pass,B,65.0
+STU0050,Rohan Patil,Other,BBA,2,Business Communication,2026,86.8,17,75,100,Pass,A,75.0
+STU0051,Aditya Kumar,Female,B.Com,5,Taxation,2024,89.7,18,71,100,Pass,A,71.0
+STU0052,Sanjay Sharma,Female,B.Com,6,Corporate Accounting,2024,91.0,18,64,100,Pass,B,64.0
+STU0053,Aditya Mishra,Male,BCA,6,Web Technology,2026,65.7,14,34,100,Fail,F,34.0
+STU0054,Ananya Kumar,Female,BCA,5,Web Technology,2026,81.2,16,85,100,Pass,A+,85.0
+STU0055,Rohan Sharma,Male,B.Com,1,Business Economics,2024,90.8,12,92,100,Pass,O,92.0
+STU0056,Arjun Pawar,Female,MBA,3,Human Resources,2026,92.2,14,62,100,Pass,B,62.0
+STU0057,Arjun Joshi,Male,BCA,6,Computer Networks,2026,86.0,15,85,100,Pass,A+,85.0
+STU0058,Rahul Patil,Female,MBA,1,Management Concepts,2025,80.6,22,72,100,Pass,A,72.0
+STU0059,Rahul Gowda,Female,B.Com,4,Business Law,2025,85.7,17,68,100,Pass,B,68.0
+STU0060,Ananya Joshi,Male,B.Com,6,Financial Accounting,2026,78.8,19,92,100,Pass,O,92.0
+STU0061,Priya Desai,Male,BCA,4,Python,2025,88.8,19,65,100,Pass,B,65.0
+STU0062,Divya Joshi,Male,BBA,5,HRM,2025,83.0,16,75,100,Pass,A,75.0
+STU0063,Nisha Sharma,Female,BCA,3,Computer Networks,2025,88.7,19,78,100,Pass,A,78.0
+STU0064,Divya Kumar,Female,B.Com,5,Business Economics,2024,61.9,10,59,100,Pass,C,59.0
+STU0065,Kavya Mishra,Female,BCA,5,Programming in C,2026,49.4,23,53,100,Pass,C,53.0
+STU0066,Kiran Joshi,Female,BCA,5,Database Management,2024,83.1,18,67,100,Pass,B,67.0
+STU0067,Aditya Patil,Female,BCA,6,Web Technology,2025,71.3,20,54,100,Pass,C,54.0
+STU0068,Vikram Kulkarni,Male,B.Com,6,Corporate Accounting,2024,84.8,15,88,100,Pass,A+,88.0
+STU0069,Aarav Patil,Female,B.Com,2,Business Economics,2026,76.1,9,81,100,Pass,A+,81.0
+STU0070,Divya Gowda,Male,BCA,4,Python,2025,79.2,17,65,100,Pass,B,65.0
+STU0071,Arjun Kumar,Male,BCA,2,Computer Networks,2026,85.3,16,95,100,Pass,O,95.0
+STU0072,Pooja Pawar,Male,BBA,4,Business Communication,2024,76.3,16,55,100,Pass,C,55.0
+STU0073,Arjun Reddy,Male,BBA,2,Principles of Management,2024,80.2,18,59,100,Pass,C,59.0
+STU0074,Sanjay Desai,Male,B.Com,2,Corporate Accounting,2026,84.1,20,49,100,Pass,P,49.0
+STU0075,Rohan Shetty,Female,BCA,2,Web Technology,2025,78.8,18,53,100,Pass,C,53.0
+STU0076,Pooja Shetty,Female,BCA,3,Web Technology,2024,68.6,21,68,100,Pass,B,68.0
+STU0077,Sneha Pawar,Female,B.Com,4,Corporate Accounting,2026,76.3,17,77,100,Pass,A,77.0
+STU0078,Priya Sharma,Female,B.Com,2,Business Law,2024,75.0,18,73,100,Pass,A,73.0
+STU0079,Divya Shetty,Male,B.Com,6,Corporate Accounting,2024,66.3,14,70,100,Pass,A,70.0
+STU0080,Vikram Shetty,Female,B.Com,1,Corporate Accounting,2025,77.2,17,67,100,Pass,B,67.0
+STU0081,Kiran Kumar,Female,MBA,4,Human Resources,2025,70.6,21,34,100,Fail,F,34.0
+STU0082,Aditya Gowda,Male,BBA,1,Marketing,2026,79.9,18,53,100,Pass,C,53.0
+STU0083,Rahul Pawar,Male,MBA,4,Financial Management,2025,78.3,18,65,100,Pass,B,65.0
+STU0084,Ananya Sharma,Female,BBA,3,Entrepreneurship,2024,100.0,21,69,100,Pass,B,69.0
+STU0085,Pooja Mishra,Male,BBA,6,HRM,2025,95.3,11,66,100,Pass,B,66.0
+STU0086,Pooja Shetty,Male,MBA,3,Financial Management,2026,64.2,14,70,100,Pass,A,70.0
+STU0087,Aarav Joshi,Male,B.Com,6,Business Economics,2026,91.2,23,74,100,Pass,A,74.0
+STU0088,Kavya Kulkarni,Male,BBA,6,Business Communication,2024,95.8,15,64,100,Pass,B,64.0
+STU0089,Pooja Pawar,Female,BCA,2,Web Technology,2024,85.5,19,65,100,Pass,B,65.0
+STU0090,Aarav Sharma,Female,B.Com,4,Financial Accounting,2025,71.9,19,63,100,Pass,B,63.0
+STU0091,Priya Gowda,Female,B.Com,6,Corporate Accounting,2024,72.0,15,73,100,Pass,A,73.0
+STU0092,Arjun Desai,Male,MBA,1,Management Concepts,2026,79.7,11,51,100,Pass,C,51.0
+STU0093,Sneha Kulkarni,Female,B.Com,2,Business Economics,2026,56.9,13,42,100,Pass,P,42.0
+STU0094,Sneha Patil,Male,B.Com,3,Business Law,2024,86.9,18,69,100,Pass,B,69.0
+STU0095,Ananya Joshi,Male,B.Com,5,Financial Accounting,2026,64.2,19,34,100,Fail,F,34.0
+STU0096,Pooja Kumar,Female,B.Com,2,Taxation,2026,100.0,15,78,100,Pass,A,78.0
+STU0097,Rahul Reddy,Male,BBA,6,HRM,2026,100.0,13,86,100,Pass,A+,86.0
+STU0098,Divya Gowda,Female,B.Com,4,Business Law,2024,90.1,17,78,100,Pass,A,78.0
+STU0099,Rahul Naik,Female,BCA,6,Python,2024,100.0,17,89,100,Pass,A+,89.0
+STU0100,Sanjay Sharma,Other,BCA,1,Programming in C,2025,82.7,16,51,100,Pass,C,51.0
+STU0101,Rahul Reddy,Female,B.Com,4,Taxation,2025,82.5,13,65,100,Pass,B,65.0
+STU0102,Rahul Kulkarni,Male,B.Com,3,Corporate Accounting,2025,62.3,19,62,100,Pass,B,62.0
+STU0103,Kiran Joshi,Male,BCA,2,Computer Networks,2026,85.8,20,73,100,Pass,A,73.0
+STU0104,Arjun Gowda,Female,BBA,6,Business Communication,2026,79.8,17,59,100,Pass,C,59.0
+STU0105,Aditya Kulkarni,Male,BBA,1,HRM,2026,85.0,15,53,100,Pass,C,53.0
+STU0106,Arjun Joshi,Male,B.Com,3,Business Law,2026,61.5,16,63,100,Pass,B,63.0
+STU0107,Nisha Mishra,Female,BCA,6,Computer Networks,2024,69.6,14,60,100,Pass,B,60.0
+STU0108,Sanjay Kumar,Female,BCA,3,Programming in C,2025,100.0,21,72,100,Pass,A,72.0
+STU0109,Rohan Desai,Female,BCA,4,Computer Networks,2025,74.2,15,78,100,Pass,A,78.0
+STU0110,Aarav Pawar,Female,BBA,5,Principles of Management,2024,85.7,10,74,100,Pass,A,74.0
+STU0111,Kavya Joshi,Female,BCA,4,Web Technology,2025,74.4,12,77,100,Pass,A,77.0
+STU0112,Sanjay Patil,Female,B.Com,1,Business Law,2025,90.0,10,70,100,Pass,A,70.0
+STU0113,Sneha Pawar,Female,BCA,2,Web Technology,2024,84.5,13,80,100,Pass,A+,80.0
+STU0114,Arjun Joshi,Female,B.Com,2,Business Law,2025,54.5,14,39,100,Pass,P,39.0
+STU0115,Nisha Gowda,Female,B.Com,1,Taxation,2026,74.6,17,55,100,Pass,C,55.0
+STU0116,Divya Patil,Female,BCA,1,Database Management,2026,75.2,15,93,100,Pass,O,93.0
+STU0117,Rahul Kumar,Male,B.Com,4,Business Law,2025,88.1,19,61,100,Pass,B,61.0
+STU0118,Ananya Kumar,Male,BBA,5,Marketing,2025,61.3,13,59,100,Pass,C,59.0
+STU0119,Sneha Patil,Male,BBA,3,Business Communication,2025,86.6,16,65,100,Pass,B,65.0
+STU0120,Nisha Sharma,Female,MBA,1,Management Concepts,2026,88.5,16,54,100,Pass,C,54.0
+STU0121,Aditya Kulkarni,Other,BBA,6,HRM,2026,95.2,15,74,100,Pass,A,74.0
+STU0122,Rohan Sharma,Female,BCA,3,Computer Networks,2026,87.0,13,75,100,Pass,A,75.0
+STU0123,Rohan Desai,Male,BCA,1,Python,2024,86.5,16,89,100,Pass,A+,89.0
+STU0124,Arjun Patil,Male,MBA,2,Financial Management,2025,73.8,16,78,100,Pass,A,78.0
+STU0125,Aditya Naik,Female,MBA,4,Financial Management,2026,70.5,15,79,100,Pass,A,79.0
+STU0126,Pooja Desai,Male,BBA,4,Principles of Management,2026,90.1,18,74,100,Pass,A,74.0
+STU0127,Divya Gowda,Male,MBA,3,Marketing Management,2025,76.7,20,78,100,Pass,A,78.0
+STU0128,Priya Naik,Female,BBA,1,HRM,2025,83.3,18,69,100,Pass,B,69.0
+STU0129,Divya Naik,Female,BBA,2,Principles of Management,2025,85.7,15,77,100,Pass,A,77.0
+STU0130,Rahul Patil,Female,B.Com,1,Corporate Accounting,2024,63.8,13,50,100,Pass,C,50.0
+STU0131,Rohan Shetty,Male,B.Com,2,Corporate Accounting,2026,85.5,18,74,100,Pass,A,74.0
+STU0132,Kavya Shetty,Female,B.Com,2,Corporate Accounting,2025,93.5,17,85,100,Pass,A+,85.0
+STU0133,Sneha Reddy,Male,MBA,6,Human Resources,2025,75.9,18,77,100,Pass,A,77.0
+STU0134,Sneha Kumar,Male,BCA,5,Database Management,2026,72.5,18,58,100,Pass,C,58.0
+STU0135,Meera Naik,Female,BCA,2,Python,2025,100.0,20,53,100,Pass,C,53.0
+STU0136,Meera Kulkarni,Female,BCA,3,Computer Networks,2025,98.0,19,65,100,Pass,B,65.0
+STU0137,Ananya Gowda,Other,BCA,1,Web Technology,2024,81.1,13,65,100,Pass,B,65.0
+STU0138,Aditya Sharma,Female,B.Com,1,Business Law,2026,100.0,20,64,100,Pass,B,64.0
+STU0139,Meera Kulkarni,Female,B.Com,3,Taxation,2025,77.5,11,48,100,Pass,P,48.0
+STU0140,Ananya Patil,Male,BBA,2,HRM,2026,84.0,20,59,100,Pass,C,59.0
+STU0141,Kiran Gowda,Male,B.Com,2,Business Law,2026,88.8,18,77,100,Pass,A,77.0
+STU0142,Rahul Desai,Male,BCA,6,Computer Networks,2024,91.2,15,89,100,Pass,A+,89.0
+STU0143,Rohan Sharma,Female,MBA,6,Management Concepts,2025,78.0,13,71,100,Pass,A,71.0
+STU0144,Aarav Patil,Male,BCA,1,Programming in C,2026,79.0,16,90,100,Pass,O,90.0
+STU0145,Meera Reddy,Male,BBA,3,Entrepreneurship,2025,97.2,20,69,100,Pass,B,69.0
+STU0146,Aditya Mishra,Female,BCA,5,Computer Networks,2024,56.5,14,36,100,Pass,P,36.0
+STU0147,Nisha Patil,Male,B.Com,1,Financial Accounting,2025,93.3,19,72,100,Pass,A,72.0
+STU0148,Meera Kulkarni,Male,BBA,2,Entrepreneurship,2025,98.2,12,39,100,Pass,P,39.0
+STU0149,Kavya Sharma,Female,BCA,1,Computer Networks,2026,72.5,21,97,100,Pass,O,97.0
+STU0150,Sneha Joshi,Female,BBA,4,Marketing,2025,71.0,11,64,100,Pass,B,64.0
+STU0151,Sneha Sharma,Female,BBA,1,Marketing,2026,91.4,18,59,100,Pass,C,59.0
+STU0152,Nisha Pawar,Female,BCA,5,Programming in C,2024,80.4,19,87,100,Pass,A+,87.0
+STU0153,Arjun Kulkarni,Female,BCA,3,Programming in C,2024,71.8,13,84,100,Pass,A+,84.0
+STU0154,Rohan Gowda,Female,B.Com,4,Taxation,2026,74.6,13,57,100,Pass,C,57.0
+STU0155,Aarav Patil,Male,B.Com,5,Taxation,2024,74.2,12,31,100,Fail,F,31.0
+STU0156,Kavya Sharma,Female,MBA,6,Human Resources,2025,96.2,18,76,100,Pass,A,76.0
+STU0157,Sneha Desai,Male,MBA,1,Marketing Management,2026,88.2,13,62,100,Pass,B,62.0
+STU0158,Priya Kulkarni,Female,BBA,5,Marketing,2026,73.3,18,66,100,Pass,B,66.0
+STU0159,Arjun Pawar,Male,BCA,4,Database Management,2025,76.2,16,80,100,Pass,A+,80.0
+STU0160,Sneha Joshi,Female,BBA,2,Business Communication,2025,98.7,17,61,100,Pass,B,61.0
+STU0161,Nisha Kulkarni,Male,BBA,4,Principles of Management,2026,76.7,16,79,100,Pass,A,79.0
+STU0162,Pooja Sharma,Male,B.Com,4,Taxation,2025,89.3,18,77,100,Pass,A,77.0
+STU0163,Sanjay Joshi,Female,MBA,6,Marketing Management,2026,82.3,21,60,100,Pass,B,60.0
+STU0164,Sanjay Reddy,Male,MBA,2,Marketing Management,2025,90.8,17,70,100,Pass,A,70.0
+STU0165,Priya Joshi,Male,BBA,1,Marketing,2026,77.2,10,61,100,Pass,B,61.0
+STU0166,Arjun Mishra,Male,MBA,6,Management Concepts,2025,71.4,10,66,100,Pass,B,66.0
+STU0167,Rahul Patil,Male,MBA,5,Human Resources,2026,95.6,15,34,100,Fail,F,34.0
+STU0168,Rohan Desai,Male,B.Com,5,Business Economics,2024,100.0,17,69,100,Pass,B,69.0
+STU0169,Pooja Joshi,Female,BCA,1,Database Management,2024,64.8,19,67,100,Pass,B,67.0
+STU0170,Priya Mishra,Male,B.Com,3,Business Economics,2024,70.2,17,76,100,Pass,A,76.0
+STU0171,Sneha Sharma,Male,BCA,6,Web Technology,2026,79.6,17,57,100,Pass,C,57.0
+STU0172,Arjun Sharma,Male,MBA,4,Management Concepts,2026,73.9,16,78,100,Pass,A,78.0
+STU0173,Ananya Kumar,Male,B.Com,2,Financial Accounting,2025,100.0,15,77,100,Pass,A,77.0
+STU0174,Rohan Reddy,Male,BBA,6,Principles of Management,2024,62.9,15,74,100,Pass,A,74.0
+STU0175,Sneha Pawar,Female,MBA,1,Human Resources,2026,65.3,17,75,100,Pass,A,75.0
+STU0176,Kiran Desai,Female,BBA,3,Business Communication,2025,85.2,20,87,100,Pass,A+,87.0
+STU0177,Divya Desai,Male,BBA,2,Marketing,2026,95.7,17,56,100,Pass,C,56.0
+STU0178,Arjun Joshi,Male,B.Com,2,Financial Accounting,2026,61.4,18,87,100,Pass,A+,87.0
+STU0179,Rahul Joshi,Male,B.Com,4,Financial Accounting,2025,79.8,14,61,100,Pass,B,61.0
+STU0180,Meera Pawar,Female,BCA,5,Database Management,2024,77.4,11,95,100,Pass,O,95.0
+STU0181,Ananya Joshi,Female,B.Com,3,Business Law,2025,92.7,15,70,100,Pass,A,70.0
+STU0182,Sanjay Kulkarni,Male,BCA,2,Python,2024,91.1,18,81,100,Pass,A+,81.0
+STU0183,Vikram Pawar,Male,B.Com,4,Business Law,2025,84.6,15,67,100,Pass,B,67.0
+STU0184,Meera Sharma,Other,BBA,6,Principles of Management,2025,66.7,16,83,100,Pass,A+,83.0
+STU0185,Divya Mishra,Female,MBA,2,Marketing Management,2026,78.4,16,73,100,Pass,A,73.0
+STU0186,Sanjay Pawar,Female,MBA,5,Human Resources,2025,100.0,19,76,100,Pass,A,76.0
+STU0187,Meera Shetty,Female,BCA,3,Computer Networks,2024,67.8,12,47,100,Pass,P,47.0
+STU0188,Ananya Pawar,Female,BCA,1,Python,2024,79.9,22,65,100,Pass,B,65.0
+STU0189,Nisha Kulkarni,Female,B.Com,2,Business Law,2025,83.3,18,72,100,Pass,A,72.0
+STU0190,Nisha Shetty,Female,B.Com,3,Business Economics,2025,75.2,14,66,100,Pass,B,66.0
+STU0191,Vikram Kulkarni,Female,BCA,4,Python,2024,89.8,14,54,100,Pass,C,54.0
+STU0192,Rahul Reddy,Female,BBA,3,Marketing,2025,58.8,22,62,100,Pass,B,62.0
+STU0193,Sneha Desai,Male,B.Com,6,Business Economics,2026,63.5,14,66,100,Pass,B,66.0
+STU0194,Sneha Desai,Female,MBA,3,Human Resources,2024,79.4,15,64,100,Pass,B,64.0
+STU0195,Aditya Kumar,Female,BBA,3,Business Communication,2024,88.1,19,73,100,Pass,A,73.0
+STU0196,Rahul Reddy,Female,BCA,1,Web Technology,2025,71.8,15,85,100,Pass,A+,85.0
+STU0197,Priya Kulkarni,Female,BCA,4,Web Technology,2024,62.4,18,53,100,Pass,C,53.0
+STU0198,Divya Kulkarni,Male,MBA,5,Marketing Management,2025,66.9,14,56,100,Pass,C,56.0
+STU0199,Pooja Reddy,Male,MBA,5,Management Concepts,2025,73.0,13,51,100,Pass,C,51.0
+STU0200,Meera Gowda,Male,BBA,6,Business Communication,2024,82.3,17,65,100,Pass,B,65.0
+STU0201,Sanjay Joshi,Male,B.Com,4,Business Law,2024,57.6,20,67,100,Pass,B,67.0
+STU0202,Meera Gowda,Female,BBA,3,HRM,2026,56.2,13,74,100,Pass,A,74.0
+STU0203,Priya Pawar,Female,BCA,5,Python,2026,86.2,17,74,100,Pass,A,74.0
+STU0204,Arjun Desai,Female,BCA,6,Programming in C,2026,95.9,15,52,100,Pass,C,52.0
+STU0205,Vikram Patil,Male,MBA,4,Business Analytics,2025,85.2,16,65,100,Pass,B,65.0
+STU0206,Kiran Naik,Male,B.Com,3,Taxation,2024,85.6,18,58,100,Pass,C,58.0
+STU0207,Nisha Kumar,Female,MBA,4,Business Analytics,2026,56.2,17,82,100,Pass,A+,82.0
+STU0208,Pooja Desai,Male,BCA,4,Programming in C,2025,85.1,11,82,100,Pass,A+,82.0
+STU0209,Vikram Joshi,Male,BCA,1,Web Technology,2025,55.4,12,70,100,Pass,A,70.0
+STU0210,Vikram Shetty,Male,BBA,5,HRM,2024,76.4,18,83,100,Pass,A+,83.0
+STU0211,Arjun Gowda,Male,BCA,3,Web Technology,2025,90.3,23,71,100,Pass,A,71.0
+STU0212,Rohan Mishra,Female,MBA,2,Management Concepts,2026,84.5,17,68,100,Pass,B,68.0
+STU0213,Vikram Naik,Male,MBA,5,Financial Management,2024,79.5,19,46,100,Pass,P,46.0
+STU0214,Kavya Gowda,Male,B.Com,6,Corporate Accounting,2024,76.1,14,82,100,Pass,A+,82.0
+STU0215,Priya Shetty,Male,BBA,3,Entrepreneurship,2024,76.1,12,46,100,Pass,P,46.0
+STU0216,Sneha Pawar,Male,BBA,3,HRM,2026,100.0,17,49,100,Pass,P,49.0
+STU0217,Vikram Kulkarni,Male,BCA,6,Computer Networks,2026,100.0,17,66,100,Pass,B,66.0
+STU0218,Aditya Pawar,Female,BBA,6,Business Communication,2024,80.8,16,54,100,Pass,C,54.0
+STU0219,Ananya Sharma,Female,B.Com,1,Financial Accounting,2026,66.6,22,55,100,Pass,C,55.0
+STU0220,Kavya Joshi,Male,BCA,1,Python,2025,82.4,16,66,100,Pass,B,66.0
+STU0221,Arjun Patil,Female,BBA,2,Business Communication,2026,79.9,16,56,100,Pass,C,56.0
+STU0222,Priya Reddy,Female,BBA,6,HRM,2026,73.5,17,58,100,Pass,C,58.0
+STU0223,Vikram Naik,Male,MBA,1,Financial Management,2026,75.8,18,80,100,Pass,A+,80.0
+STU0224,Kiran Desai,Female,B.Com,2,Corporate Accounting,2024,73.4,13,57,100,Pass,C,57.0
+STU0225,Pooja Desai,Male,B.Com,2,Business Law,2026,100.0,16,66,100,Pass,B,66.0
+STU0226,Ananya Sharma,Male,MBA,6,Marketing Management,2025,84.3,20,53,100,Pass,C,53.0
+STU0227,Meera Kulkarni,Female,MBA,3,Marketing Management,2024,95.3,11,85,100,Pass,A+,85.0
+STU0228,Priya Joshi,Female,B.Com,4,Business Law,2026,78.7,15,43,100,Pass,P,43.0
+STU0229,Vikram Mishra,Female,B.Com,3,Corporate Accounting,2026,86.9,15,65,100,Pass,B,65.0
+STU0230,Divya Reddy,Female,BBA,1,HRM,2025,92.6,10,44,100,Pass,P,44.0
+STU0231,Divya Kumar,Male,BCA,5,Web Technology,2024,92.3,15,76,100,Pass,A,76.0
+STU0232,Kavya Pawar,Male,BBA,5,Entrepreneurship,2026,89.4,21,80,100,Pass,A+,80.0
+STU0233,Meera Naik,Female,B.Com,1,Business Economics,2026,86.6,16,76,100,Pass,A,76.0
+STU0234,Pooja Desai,Female,BBA,3,Marketing,2026,82.1,12,79,100,Pass,A,79.0
+STU0235,Sanjay Reddy,Female,BBA,2,Principles of Management,2024,89.3,17,61,100,Pass,B,61.0
+STU0236,Priya Desai,Female,BCA,5,Programming in C,2024,93.5,12,75,100,Pass,A,75.0
+STU0237,Sneha Joshi,Female,BCA,4,Web Technology,2024,83.7,18,65,100,Pass,B,65.0
+STU0238,Rohan Reddy,Female,BCA,1,Python,2025,68.9,11,51,100,Pass,C,51.0
+STU0239,Sneha Desai,Male,B.Com,5,Financial Accounting,2026,97.6,16,65,100,Pass,B,65.0
+STU0240,Meera Naik,Female,BCA,4,Web Technology,2024,88.0,14,82,100,Pass,A+,82.0
+STU0241,Meera Pawar,Female,B.Com,4,Business Law,2026,87.0,13,63,100,Pass,B,63.0
+STU0242,Divya Pawar,Male,B.Com,2,Taxation,2026,69.2,16,65,100,Pass,B,65.0
+STU0243,Kavya Desai,Male,BBA,5,Principles of Management,2024,49.9,7,76,100,Pass,A,76.0
+STU0244,Divya Joshi,Female,BCA,5,Programming in C,2026,93.3,19,45,100,Pass,P,45.0
+STU0245,Meera Pawar,Male,BCA,1,Database Management,2024,90.1,15,47,100,Pass,P,47.0
+STU0246,Kavya Pawar,Female,MBA,4,Financial Management,2026,69.2,14,56,100,Pass,C,56.0
+STU0247,Vikram Sharma,Female,MBA,4,Management Concepts,2026,62.2,13,53,100,Pass,C,53.0
+STU0248,Aarav Desai,Male,B.Com,4,Business Economics,2026,74.8,13,69,100,Pass,B,69.0
+STU0249,Rahul Shetty,Female,B.Com,3,Taxation,2025,75.0,15,62,100,Pass,B,62.0
+STU0250,Arjun Sharma,Male,B.Com,2,Business Law,2025,90.8,15,66,100,Pass,B,66.0
+STU0251,Sneha Gowda,Male,BCA,5,Programming in C,2025,84.4,17,88,100,Pass,A+,88.0
+STU0252,Nisha Desai,Female,BBA,2,Business Communication,2026,78.8,14,69,100,Pass,B,69.0
+STU0253,Kiran Mishra,Male,MBA,2,Management Concepts,2026,92.6,17,71,100,Pass,A,71.0
+STU0254,Kiran Gowda,Other,MBA,5,Management Concepts,2024,74.7,17,71,100,Pass,A,71.0
+STU0255,Vikram Desai,Female,BBA,1,Entrepreneurship,2024,88.9,21,53,100,Pass,C,53.0
+STU0256,Aarav Pawar,Male,MBA,6,Financial Management,2026,81.7,18,59,100,Pass,C,59.0
+STU0257,Arjun Kumar,Female,B.Com,6,Business Law,2025,67.3,18,45,100,Pass,P,45.0
+STU0258,Meera Kulkarni,Male,MBA,2,Management Concepts,2024,89.3,16,64,100,Pass,B,64.0
+STU0259,Kavya Desai,Female,BCA,3,Database Management,2026,92.1,22,78,100,Pass,A,78.0
+STU0260,Meera Desai,Female,BCA,2,Database Management,2024,83.1,18,53,100,Pass,C,53.0
+STU0261,Rahul Shetty,Male,BCA,3,Programming in C,2026,88.4,11,62,100,Pass,B,62.0
+STU0262,Kavya Naik,Female,BBA,4,Principles of Management,2026,86.2,15,64,100,Pass,B,64.0
+STU0263,Nisha Sharma,Female,B.Com,2,Financial Accounting,2024,66.5,15,38,100,Pass,P,38.0
+STU0264,Meera Sharma,Female,BBA,3,Marketing,2026,58.3,17,50,100,Pass,C,50.0
+STU0265,Aarav Mishra,Male,MBA,3,Business Analytics,2026,81.0,14,61,100,Pass,B,61.0
+STU0266,Ananya Pawar,Female,MBA,2,Marketing Management,2026,83.0,19,78,100,Pass,A,78.0
+STU0267,Divya Mishra,Male,BCA,1,Programming in C,2026,74.1,15,76,100,Pass,A,76.0
+STU0268,Kavya Reddy,Female,B.Com,5,Business Economics,2025,86.3,19,75,100,Pass,A,75.0
+STU0269,Divya Joshi,Female,MBA,2,Financial Management,2025,84.4,18,78,100,Pass,A,78.0
+STU0270,Kavya Mishra,Female,BBA,1,Principles of Management,2026,100.0,17,65,100,Pass,B,65.0
+STU0271,Rohan Kulkarni,Male,BCA,3,Web Technology,2025,73.2,17,61,100,Pass,B,61.0
+STU0272,Vikram Sharma,Male,B.Com,1,Taxation,2026,100.0,14,77,100,Pass,A,77.0
+STU0273,Arjun Pawar,Male,B.Com,4,Business Law,2024,81.3,13,77,100,Pass,A,77.0
+STU0274,Divya Patil,Other,BBA,1,Business Communication,2025,89.5,14,59,100,Pass,C,59.0
+STU0275,Meera Pawar,Male,MBA,2,Marketing Management,2025,88.7,24,85,100,Pass,A+,85.0
+STU0276,Nisha Reddy,Male,BBA,5,Business Communication,2024,78.7,17,51,100,Pass,C,51.0
+STU0277,Kiran Pawar,Male,B.Com,1,Corporate Accounting,2026,100.0,10,74,100,Pass,A,74.0
+STU0278,Nisha Sharma,Female,B.Com,6,Business Economics,2025,100.0,18,79,100,Pass,A,79.0
+STU0279,Priya Gowda,Male,BBA,2,Principles of Management,2026,80.0,15,67,100,Pass,B,67.0
+STU0280,Sanjay Mishra,Female,BBA,2,Business Communication,2025,93.9,15,66,100,Pass,B,66.0
+STU0281,Aarav Patil,Male,BCA,4,Web Technology,2025,96.2,13,94,100,Pass,O,94.0
+STU0282,Meera Kumar,Male,BCA,6,Web Technology,2024,83.0,16,58,100,Pass,C,58.0
+STU0283,Aarav Kulkarni,Female,BBA,5,Marketing,2026,100.0,17,75,100,Pass,A,75.0
+STU0284,Vikram Reddy,Male,B.Com,5,Financial Accounting,2026,81.6,13,66,100,Pass,B,66.0
+STU0285,Meera Sharma,Female,BCA,2,Database Management,2026,87.4,11,61,100,Pass,B,61.0
+STU0286,Ananya Reddy,Male,MBA,2,Human Resources,2025,89.4,19,38,100,Pass,P,38.0
+STU0287,Aarav Kulkarni,Female,BCA,4,Web Technology,2025,55.8,16,51,100,Pass,C,51.0
+STU0288,Pooja Sharma,Female,B.Com,1,Corporate Accounting,2024,61.7,17,57,100,Pass,C,57.0
+STU0289,Arjun Desai,Male,B.Com,3,Taxation,2025,67.9,14,89,100,Pass,A+,89.0
+STU0290,Nisha Gowda,Male,BCA,2,Programming in C,2024,87.0,18,73,100,Pass,A,73.0
+STU0291,Aarav Sharma,Male,B.Com,5,Financial Accounting,2026,95.2,19,65,100,Pass,B,65.0
+STU0292,Kavya Joshi,Female,B.Com,2,Financial Accounting,2026,76.6,8,55,100,Pass,C,55.0
+STU0293,Pooja Sharma,Female,BBA,1,Business Communication,2026,96.2,18,74,100,Pass,A,74.0
+STU0294,Sneha Joshi,Female,BCA,6,Python,2025,78.8,23,72,100,Pass,A,72.0
+STU0295,Priya Naik,Female,B.Com,5,Business Economics,2026,55.8,9,68,100,Pass,B,68.0
+STU0296,Vikram Mishra,Other,BCA,1,Database Management,2024,84.9,15,68,100,Pass,B,68.0
+STU0297,Rohan Sharma,Male,BCA,1,Programming in C,2026,98.3,10,69,100,Pass,B,69.0
+STU0298,Priya Mishra,Male,B.Com,3,Financial Accounting,2026,98.5,18,81,100,Pass,A+,81.0
+STU0299,Rohan Pawar,Male,BCA,2,Database Management,2026,83.7,20,72,100,Pass,A,72.0
+STU0300,Pooja Joshi,Female,BBA,2,Business Communication,2026,100.0,19,91,100,Pass,O,91.0
+STU0301,Sanjay Shetty,Female,B.Com,1,Financial Accounting,2026,80.7,15,88,100,Pass,A+,88.0
+STU0302,Kavya Reddy,Male,BCA,2,Python,2026,79.0,11,77,100,Pass,A,77.0
+STU0303,Kavya Patil,Female,BCA,2,Python,2025,94.4,10,70,100,Pass,A,70.0
+STU0304,Kiran Naik,Male,BBA,6,Business Communication,2026,77.1,14,64,100,Pass,B,64.0
+STU0305,Nisha Joshi,Male,BCA,2,Python,2026,72.5,17,44,100,Pass,P,44.0
+STU0306,Arjun Naik,Male,B.Com,3,Business Law,2025,63.3,19,45,100,Pass,P,45.0
+STU0307,Sneha Sharma,Female,BBA,6,Entrepreneurship,2024,61.5,21,59,100,Pass,C,59.0
+STU0308,Priya Gowda,Male,BBA,6,Entrepreneurship,2025,81.8,11,91,100,Pass,O,91.0
+STU0309,Pooja Pawar,Male,BCA,5,Web Technology,2025,71.2,19,69,100,Pass,B,69.0
+STU0310,Aditya Shetty,Male,BBA,4,Marketing,2026,91.0,15,100,100,Pass,O,100.0
+STU0311,Kiran Naik,Female,B.Com,6,Financial Accounting,2025,88.0,15,58,100,Pass,C,58.0
+STU0312,Aarav Kulkarni,Male,B.Com,2,Financial Accounting,2024,68.1,16,47,100,Pass,P,47.0
+STU0313,Arjun Patil,Male,B.Com,3,Business Law,2026,89.3,15,69,100,Pass,B,69.0
+STU0314,Rohan Sharma,Male,BCA,2,Python,2025,59.7,18,65,100,Pass,B,65.0
+STU0315,Aarav Desai,Female,BCA,1,Database Management,2024,80.9,16,66,100,Pass,B,66.0
+STU0316,Pooja Reddy,Male,BBA,6,Marketing,2025,91.0,18,60,100,Pass,B,60.0
+STU0317,Priya Reddy,Female,BCA,5,Web Technology,2024,76.0,18,82,100,Pass,A+,82.0
+STU0318,Sneha Gowda,Female,BCA,4,Python,2024,98.7,19,76,100,Pass,A,76.0
+STU0319,Kavya Mishra,Male,BCA,1,Web Technology,2026,83.4,16,60,100,Pass,B,60.0
+STU0320,Divya Kulkarni,Female,BCA,5,Web Technology,2025,79.6,22,44,100,Pass,P,44.0
+STU0321,Aditya Kumar,Male,BBA,2,Principles of Management,2024,94.6,17,77,100,Pass,A,77.0
+STU0322,Meera Pawar,Female,B.Com,5,Taxation,2026,64.2,18,72,100,Pass,A,72.0
+STU0323,Kiran Kulkarni,Male,BBA,5,HRM,2025,76.6,22,62,100,Pass,B,62.0
+STU0324,Rahul Desai,Female,MBA,6,Business Analytics,2026,59.1,15,67,100,Pass,B,67.0
+STU0325,Meera Pawar,Male,BCA,6,Web Technology,2025,82.5,21,85,100,Pass,A+,85.0
+STU0326,Meera Desai,Male,BBA,3,Marketing,2026,87.2,18,98,100,Pass,O,98.0
+STU0327,Arjun Kulkarni,Male,BBA,2,Business Communication,2026,71.4,20,82,100,Pass,A+,82.0
+STU0328,Sanjay Mishra,Male,BCA,2,Web Technology,2026,92.9,20,71,100,Pass,A,71.0
+STU0329,Sanjay Pawar,Female,MBA,2,Marketing Management,2025,89.8,14,48,100,Pass,P,48.0
+STU0330,Meera Kulkarni,Male,B.Com,5,Business Economics,2026,97.5,17,70,100,Pass,A,70.0
+STU0331,Meera Desai,Female,MBA,4,Management Concepts,2025,67.4,18,43,100,Pass,P,43.0
+STU0332,Ananya Gowda,Male,BCA,2,Computer Networks,2026,92.2,21,60,100,Pass,B,60.0
+STU0333,Divya Shetty,Female,B.Com,1,Business Law,2025,80.3,20,85,100,Pass,A+,85.0
+STU0334,Rohan Sharma,Female,MBA,3,Financial Management,2026,82.1,20,82,100,Pass,A+,82.0
+STU0335,Aarav Desai,Male,BCA,5,Computer Networks,2024,81.0,13,55,100,Pass,C,55.0
+STU0336,Aarav Kumar,Female,B.Com,4,Corporate Accounting,2025,100.0,10,58,100,Pass,C,58.0
+STU0337,Vikram Gowda,Female,MBA,3,Management Concepts,2024,71.5,17,63,100,Pass,B,63.0
+STU0338,Sanjay Sharma,Female,BCA,6,Python,2025,83.3,15,63,100,Pass,B,63.0
+STU0339,Vikram Shetty,Male,BBA,4,Marketing,2024,87.3,17,65,100,Pass,B,65.0
+STU0340,Rahul Kulkarni,Female,BCA,4,Programming in C,2025,79.6,14,80,100,Pass,A+,80.0
+STU0341,Meera Kumar,Male,B.Com,6,Business Economics,2026,61.0,13,46,100,Pass,P,46.0
+STU0342,Meera Patil,Female,BCA,4,Python,2024,83.6,13,73,100,Pass,A,73.0
+STU0343,Vikram Patil,Male,MBA,4,Marketing Management,2026,80.1,7,72,100,Pass,A,72.0
+STU0344,Ananya Reddy,Female,B.Com,2,Corporate Accounting,2024,69.5,16,63,100,Pass,B,63.0
+STU0345,Priya Shetty,Male,B.Com,1,Corporate Accounting,2026,96.2,17,48,100,Pass,P,48.0
+STU0346,Kiran Kumar,Male,BBA,4,Entrepreneurship,2026,68.1,12,49,100,Pass,P,49.0
+STU0347,Meera Sharma,Male,BBA,4,HRM,2024,79.4,20,99,100,Pass,O,99.0
+STU0348,Aarav Sharma,Male,B.Com,4,Business Economics,2026,94.8,15,84,100,Pass,A+,84.0
+STU0349,Vikram Desai,Male,B.Com,3,Financial Accounting,2025,64.2,19,65,100,Pass,B,65.0
+STU0350,Aarav Desai,Female,BCA,4,Programming in C,2026,74.4,14,45,100,Pass,P,45.0
+STU0351,Kiran Shetty,Male,BCA,1,Database Management,2026,91.1,19,79,100,Pass,A,79.0
+STU0352,Rohan Desai,Female,B.Com,4,Business Economics,2024,88.1,17,63,100,Pass,B,63.0
+STU0353,Meera Gowda,Female,BCA,6,Database Management,2026,86.2,16,70,100,Pass,A,70.0
+STU0354,Priya Shetty,Female,BBA,4,HRM,2025,73.4,19,59,100,Pass,C,59.0
+STU0355,Nisha Gowda,Male,BBA,2,Marketing,2026,74.9,19,63,100,Pass,B,63.0
+STU0356,Sanjay Kulkarni,Female,B.Com,5,Corporate Accounting,2025,60.9,12,66,100,Pass,B,66.0
+STU0357,Vikram Reddy,Male,BBA,4,Principles of Management,2024,76.1,18,47,100,Pass,P,47.0
+STU0358,Sanjay Pawar,Male,B.Com,3,Taxation,2026,70.7,16,65,100,Pass,B,65.0
+STU0359,Meera Desai,Female,MBA,5,Management Concepts,2026,92.8,13,82,100,Pass,A+,82.0
+STU0360,Meera Sharma,Male,B.Com,3,Taxation,2025,82.8,19,65,100,Pass,B,65.0
+STU0361,Sneha Patil,Female,BCA,6,Programming in C,2026,75.2,19,76,100,Pass,A,76.0
+STU0362,Ananya Shetty,Female,B.Com,2,Corporate Accounting,2025,99.3,16,70,100,Pass,A,70.0
+STU0363,Meera Kulkarni,Male,BCA,3,Computer Networks,2026,100.0,12,57,100,Pass,C,57.0
+STU0364,Aditya Sharma,Other,BCA,5,Computer Networks,2024,74.5,10,52,100,Pass,C,52.0
+STU0365,Rohan Mishra,Male,BCA,6,Programming in C,2026,86.4,19,72,100,Pass,A,72.0
+STU0366,Priya Gowda,Female,B.Com,1,Corporate Accounting,2024,83.6,15,63,100,Pass,B,63.0
+STU0367,Divya Naik,Female,B.Com,5,Taxation,2025,74.7,12,57,100,Pass,C,57.0
+STU0368,Priya Naik,Female,BBA,6,Marketing,2026,66.5,14,77,100,Pass,A,77.0
+STU0369,Meera Kumar,Male,BBA,3,Entrepreneurship,2025,88.0,22,62,100,Pass,B,62.0
+STU0370,Pooja Joshi,Female,B.Com,5,Corporate Accounting,2026,100.0,19,58,100,Pass,C,58.0
+STU0371,Aarav Desai,Male,BCA,6,Web Technology,2024,91.9,17,80,100,Pass,A+,80.0
+STU0372,Vikram Shetty,Female,MBA,5,Management Concepts,2026,93.6,8,60,100,Pass,B,60.0
+STU0373,Sneha Kumar,Male,BCA,4,Programming in C,2026,95.9,15,71,100,Pass,A,71.0
+STU0374,Arjun Kulkarni,Female,B.Com,6,Corporate Accounting,2026,94.9,18,55,100,Pass,C,55.0
+STU0375,Nisha Kumar,Male,BBA,1,Business Communication,2025,87.8,17,70,100,Pass,A,70.0
+STU0376,Rahul Shetty,Male,BCA,3,Programming in C,2024,82.3,20,47,100,Pass,P,47.0
+STU0377,Kavya Desai,Male,B.Com,4,Corporate Accounting,2026,81.7,16,60,100,Pass,B,60.0
+STU0378,Kavya Patil,Male,BBA,2,HRM,2026,75.3,16,96,100,Pass,O,96.0
+STU0379,Rohan Reddy,Male,BCA,6,Computer Networks,2025,97.6,21,74,100,Pass,A,74.0
+STU0380,Aditya Kulkarni,Male,B.Com,1,Taxation,2025,100.0,14,65,100,Pass,B,65.0
+STU0381,Aarav Kumar,Female,B.Com,4,Taxation,2026,89.6,11,95,100,Pass,O,95.0
+STU0382,Vikram Mishra,Male,BCA,5,Database Management,2025,90.1,15,100,100,Pass,O,100.0
+STU0383,Arjun Pawar,Female,B.Com,3,Business Law,2024,93.6,10,75,100,Pass,A,75.0
+STU0384,Aarav Pawar,Male,B.Com,2,Business Economics,2026,82.1,12,77,100,Pass,A,77.0
+STU0385,Vikram Reddy,Female,BCA,4,Database Management,2026,85.9,17,82,100,Pass,A+,82.0
+STU0386,Kiran Reddy,Female,BCA,1,Computer Networks,2024,80.7,15,56,100,Pass,C,56.0
+STU0387,Vikram Joshi,Female,BBA,5,Marketing,2026,97.7,13,84,100,Pass,A+,84.0
+STU0388,Vikram Shetty,Male,MBA,1,Marketing Management,2026,76.8,15,58,100,Pass,C,58.0
+STU0389,Kavya Pawar,Female,B.Com,1,Corporate Accounting,2026,82.0,17,71,100,Pass,A,71.0
+STU0390,Sneha Sharma,Male,BCA,1,Python,2025,90.5,13,86,100,Pass,A+,86.0
+STU0391,Kiran Kumar,Female,B.Com,3,Financial Accounting,2026,69.8,14,68,100,Pass,B,68.0
+STU0392,Priya Patil,Female,MBA,6,Management Concepts,2024,92.7,14,86,100,Pass,A+,86.0
+STU0393,Kavya Shetty,Female,BCA,2,Web Technology,2026,74.8,18,92,100,Pass,O,92.0
+STU0394,Nisha Desai,Female,BBA,5,Principles of Management,2024,82.5,16,77,100,Pass,A,77.0
+STU0395,Vikram Kulkarni,Female,B.Com,6,Corporate Accounting,2025,90.6,18,73,100,Pass,A,73.0
+STU0396,Meera Patil,Male,BCA,2,Python,2026,84.0,18,77,100,Pass,A,77.0
+STU0397,Ananya Sharma,Female,MBA,5,Business Analytics,2024,86.1,14,77,100,Pass,A,77.0
+STU0398,Aditya Patil,Male,B.Com,4,Business Economics,2025,93.7,22,77,100,Pass,A,77.0
+STU0399,Aarav Mishra,Male,B.Com,5,Business Economics,2024,77.6,19,71,100,Pass,A,71.0
+STU0400,Rahul Desai,Female,BCA,6,Python,2025,86.6,14,67,100,Pass,B,67.0
+STU0401,Priya Gowda,Female,B.Com,4,Financial Accounting,2026,81.4,18,74,100,Pass,A,74.0
+STU0402,Vikram Gowda,Male,BBA,5,Entrepreneurship,2026,71.9,19,50,100,Pass,C,50.0
+STU0403,Aditya Sharma,Male,BBA,1,Entrepreneurship,2024,91.5,18,72,100,Pass,A,72.0
+STU0404,Vikram Sharma,Female,B.Com,2,Business Law,2025,89.6,13,51,100,Pass,C,51.0
+STU0405,Pooja Pawar,Male,B.Com,3,Financial Accounting,2026,82.9,16,52,100,Pass,C,52.0
+STU0406,Rahul Reddy,Female,BCA,4,Python,2026,75.7,15,81,100,Pass,A+,81.0
+STU0407,Aarav Naik,Female,B.Com,1,Business Economics,2024,93.2,16,63,100,Pass,B,63.0
+STU0408,Priya Desai,Male,BBA,3,Marketing,2026,67.5,23,80,100,Pass,A+,80.0
+STU0409,Kavya Reddy,Other,BBA,6,Business Communication,2026,84.8,13,60,100,Pass,B,60.0
+STU0410,Ananya Pawar,Male,B.Com,6,Financial Accounting,2025,77.1,13,86,100,Pass,A+,86.0
+STU0411,Ananya Patil,Female,BCA,3,Database Management,2024,92.0,19,55,100,Pass,C,55.0
+STU0412,Sanjay Gowda,Male,BBA,5,HRM,2025,72.7,19,48,100,Pass,P,48.0
+STU0413,Kavya Gowda,Female,B.Com,1,Taxation,2025,77.9,14,71,100,Pass,A,71.0
+STU0414,Sneha Patil,Female,MBA,5,Financial Management,2025,85.6,15,89,100,Pass,A+,89.0
+STU0415,Sanjay Sharma,Female,BCA,5,Python,2024,93.9,15,66,100,Pass,B,66.0
+STU0416,Meera Shetty,Male,BBA,2,Business Communication,2025,73.6,21,60,100,Pass,B,60.0
+STU0417,Meera Shetty,Male,BBA,2,Business Communication,2024,67.1,15,78,100,Pass,A,78.0
+STU0418,Sneha Joshi,Female,BBA,1,Entrepreneurship,2024,75.6,17,74,100,Pass,A,74.0
+STU0419,Kavya Pawar,Male,MBA,4,Marketing Management,2024,92.3,25,82,100,Pass,A+,82.0
+STU0420,Sanjay Patil,Male,BCA,6,Computer Networks,2026,76.4,15,75,100,Pass,A,75.0
+STU0421,Ananya Shetty,Male,B.Com,2,Corporate Accounting,2024,94.5,11,80,100,Pass,A+,80.0
+STU0422,Arjun Joshi,Female,BCA,3,Computer Networks,2025,88.4,14,70,100,Pass,A,70.0
+STU0423,Kavya Reddy,Female,B.Com,5,Corporate Accounting,2026,82.6,15,64,100,Pass,B,64.0
+STU0424,Vikram Naik,Female,BCA,5,Programming in C,2024,100.0,12,82,100,Pass,A+,82.0
+STU0425,Divya Joshi,Male,BBA,5,Principles of Management,2026,82.7,18,73,100,Pass,A,73.0
+STU0426,Kavya Sharma,Male,B.Com,5,Financial Accounting,2025,76.2,16,53,100,Pass,C,53.0
+STU0427,Aarav Shetty,Male,B.Com,1,Financial Accounting,2025,67.9,15,65,100,Pass,B,65.0
+STU0428,Rahul Pawar,Male,BCA,1,Python,2026,75.6,14,66,100,Pass,B,66.0
+STU0429,Sneha Sharma,Female,MBA,1,Management Concepts,2026,85.6,14,93,100,Pass,O,93.0
+STU0430,Nisha Desai,Female,BCA,1,Python,2025,76.4,11,52,100,Pass,C,52.0
+STU0431,Rahul Pawar,Male,BBA,3,Business Communication,2025,79.1,15,43,100,Pass,P,43.0
+STU0432,Kiran Kulkarni,Male,BCA,1,Web Technology,2025,68.3,21,74,100,Pass,A,74.0
+STU0433,Priya Shetty,Male,B.Com,6,Taxation,2025,59.8,15,64,100,Pass,B,64.0
+STU0434,Pooja Shetty,Male,MBA,6,Marketing Management,2025,95.5,16,71,100,Pass,A,71.0
+STU0435,Ananya Pawar,Male,BCA,4,Python,2026,87.8,18,93,100,Pass,O,93.0
+STU0436,Rohan Joshi,Male,BCA,6,Python,2024,87.8,16,60,100,Pass,B,60.0
+STU0437,Arjun Kumar,Male,BBA,5,Business Communication,2024,77.9,15,81,100,Pass,A+,81.0
+STU0438,Meera Kulkarni,Male,B.Com,1,Business Law,2024,89.7,18,94,100,Pass,O,94.0
+STU0439,Rahul Reddy,Female,B.Com,3,Taxation,2025,90.5,12,71,100,Pass,A,71.0
+STU0440,Vikram Gowda,Male,MBA,1,Management Concepts,2025,61.1,19,81,100,Pass,A+,81.0
+STU0441,Rohan Shetty,Male,BCA,6,Computer Networks,2026,88.7,15,41,100,Pass,P,41.0
+STU0442,Meera Kumar,Female,B.Com,2,Taxation,2026,96.4,19,82,100,Pass,A+,82.0
+STU0443,Rahul Mishra,Female,B.Com,2,Business Economics,2026,71.5,17,61,100,Pass,B,61.0
+STU0444,Arjun Kumar,Male,B.Com,1,Corporate Accounting,2025,88.5,20,66,100,Pass,B,66.0
+STU0445,Priya Mishra,Female,BBA,5,HRM,2024,86.9,13,76,100,Pass,A,76.0
+STU0446,Aditya Reddy,Female,MBA,4,Business Analytics,2025,80.6,15,72,100,Pass,A,72.0
+STU0447,Meera Kulkarni,Female,B.Com,3,Taxation,2026,82.4,11,63,100,Pass,B,63.0
+STU0448,Kavya Gowda,Female,BBA,4,HRM,2025,80.8,15,87,100,Pass,A+,87.0
+STU0449,Arjun Shetty,Male,MBA,4,Human Resources,2026,78.3,14,78,100,Pass,A,78.0
+STU0450,Rohan Naik,Female,BCA,6,Python,2025,74.9,19,87,100,Pass,A+,87.0
+STU0451,Aditya Reddy,Female,B.Com,4,Taxation,2026,63.3,15,75,100,Pass,A,75.0
+STU0452,Vikram Kulkarni,Male,B.Com,3,Financial Accounting,2025,83.2,15,51,100,Pass,C,51.0
+STU0453,Rohan Patil,Female,B.Com,6,Business Economics,2026,91.4,18,79,100,Pass,A,79.0
+STU0454,Arjun Kulkarni,Female,B.Com,2,Business Economics,2024,85.7,18,71,100,Pass,A,71.0
+STU0455,Divya Reddy,Female,B.Com,6,Business Economics,2026,85.4,13,95,100,Pass,O,95.0
+STU0456,Aarav Shetty,Female,MBA,3,Financial Management,2025,100.0,15,77,100,Pass,A,77.0
+STU0457,Meera Naik,Female,BBA,1,Principles of Management,2024,92.7,12,100,100,Pass,O,100.0
+STU0458,Vikram Reddy,Female,BCA,4,Programming in C,2024,90.7,18,69,100,Pass,B,69.0
+STU0459,Rohan Sharma,Female,BBA,5,Entrepreneurship,2025,61.6,20,74,100,Pass,A,74.0
+STU0460,Pooja Pawar,Male,BCA,5,Computer Networks,2026,72.3,16,79,100,Pass,A,79.0
+STU0461,Rahul Naik,Male,BCA,3,Python,2026,90.0,14,85,100,Pass,A+,85.0
+STU0462,Meera Shetty,Male,BBA,5,Entrepreneurship,2026,84.6,11,51,100,Pass,C,51.0
+STU0463,Priya Reddy,Male,MBA,3,Marketing Management,2026,97.7,20,66,100,Pass,B,66.0
+STU0464,Aarav Patil,Male,BBA,4,Marketing,2025,88.9,15,73,100,Pass,A,73.0
+STU0465,Kiran Desai,Male,MBA,5,Financial Management,2025,77.3,15,70,100,Pass,A,70.0
+STU0466,Rahul Pawar,Female,BBA,3,Marketing,2024,87.4,18,75,100,Pass,A,75.0
+STU0467,Priya Naik,Male,B.Com,5,Financial Accounting,2026,74.4,14,67,100,Pass,B,67.0
+STU0468,Kavya Shetty,Female,MBA,3,Human Resources,2026,68.7,24,70,100,Pass,A,70.0
+STU0469,Sneha Joshi,Male,MBA,4,Management Concepts,2026,96.1,14,60,100,Pass,B,60.0
+STU0470,Aarav Sharma,Female,B.Com,6,Business Economics,2025,73.8,18,55,100,Pass,C,55.0
+STU0471,Rahul Sharma,Female,BCA,4,Python,2025,87.2,16,77,100,Pass,A,77.0
+STU0472,Meera Pawar,Male,B.Com,2,Financial Accounting,2025,87.0,16,72,100,Pass,A,72.0
+STU0473,Pooja Desai,Female,B.Com,6,Business Law,2026,84.5,17,76,100,Pass,A,76.0
+STU0474,Rohan Shetty,Male,BCA,4,Python,2025,82.8,15,62,100,Pass,B,62.0
+STU0475,Kiran Gowda,Female,BBA,5,Entrepreneurship,2025,63.2,24,72,100,Pass,A,72.0
+STU0476,Sneha Shetty,Male,BBA,5,HRM,2026,78.9,15,59,100,Pass,C,59.0
+STU0477,Rohan Kulkarni,Female,BCA,1,Web Technology,2025,79.8,17,50,100,Pass,C,50.0
+STU0478,Arjun Mishra,Female,B.Com,6,Business Economics,2026,81.3,19,82,100,Pass,A+,82.0
+STU0479,Priya Pawar,Female,B.Com,1,Business Law,2025,86.6,19,76,100,Pass,A,76.0
+STU0480,Rahul Patil,Female,B.Com,1,Corporate Accounting,2026,86.1,13,44,100,Pass,P,44.0
+STU0481,Sneha Shetty,Male,BBA,2,Principles of Management,2026,100.0,15,65,100,Pass,B,65.0
+STU0482,Nisha Pawar,Female,BBA,2,Entrepreneurship,2024,88.8,13,47,100,Pass,P,47.0
+STU0483,Divya Reddy,Female,BCA,3,Computer Networks,2024,85.3,8,81,100,Pass,A+,81.0
+STU0484,Ananya Gowda,Male,B.Com,3,Financial Accounting,2026,78.6,15,60,100,Pass,B,60.0
+STU0485,Nisha Kumar,Female,MBA,4,Marketing Management,2025,99.2,19,67,100,Pass,B,67.0
+STU0486,Kavya Kulkarni,Male,B.Com,3,Business Law,2025,91.4,17,73,100,Pass,A,73.0
+STU0487,Ananya Patil,Male,MBA,1,Financial Management,2025,97.7,18,75,100,Pass,A,75.0
+STU0488,Kavya Gowda,Male,BCA,2,Computer Networks,2025,85.3,16,92,100,Pass,O,92.0
+STU0489,Nisha Kulkarni,Male,B.Com,3,Financial Accounting,2024,88.5,12,59,100,Pass,C,59.0
+STU0490,Aditya Pawar,Male,B.Com,6,Taxation,2024,77.5,12,72,100,Pass,A,72.0
+STU0491,Sneha Reddy,Female,BCA,2,Web Technology,2026,86.6,17,90,100,Pass,O,90.0
+STU0492,Ananya Patil,Male,B.Com,6,Business Economics,2024,67.9,13,70,100,Pass,A,70.0
+STU0493,Aditya Patil,Male,BBA,5,Principles of Management,2026,85.6,14,84,100,Pass,A+,84.0
+STU0494,Priya Sharma,Female,B.Com,4,Business Law,2025,68.6,9,46,100,Pass,P,46.0
+STU0495,Nisha Reddy,Female,MBA,3,Business Analytics,2024,75.0,18,70,100,Pass,A,70.0
+STU0496,Vikram Gowda,Male,B.Com,6,Business Law,2024,64.5,13,50,100,Pass,C,50.0
+STU0497,Priya Naik,Female,BBA,4,Principles of Management,2024,57.4,15,59,100,Pass,C,59.0
+STU0498,Kiran Desai,Female,MBA,4,Management Concepts,2026,69.9,16,73,100,Pass,A,73.0
+STU0499,Vikram Pawar,Male,B.Com,6,Financial Accounting,2026,70.4,17,75,100,Pass,A,75.0
+STU0500,Priya Joshi,Female,BBA,4,Entrepreneurship,2025,82.7,16,87,100,Pass,A+,87.0
+STU0501,Rohan Mishra,Female,B.Com,5,Taxation,2026,81.4,10,84,100,Pass,A+,84.0
+STU0502,Kavya Pawar,Male,BBA,4,Marketing,2025,77.5,10,67,100,Pass,B,67.0
+STU0503,Ananya Gowda,Male,BBA,4,Entrepreneurship,2026,96.7,15,77,100,Pass,A,77.0
+STU0504,Aditya Reddy,Male,BCA,5,Programming in C,2026,70.6,17,45,100,Pass,P,45.0
+STU0505,Ananya Sharma,Female,B.Com,5,Business Economics,2026,79.2,18,77,100,Pass,A,77.0
+STU0506,Vikram Shetty,Female,BCA,1,Programming in C,2025,75.2,17,51,100,Pass,C,51.0
+STU0507,Kavya Patil,Male,MBA,2,Marketing Management,2026,74.4,14,74,100,Pass,A,74.0
+STU0508,Sneha Shetty,Male,B.Com,1,Business Economics,2025,91.8,23,73,100,Pass,A,73.0
+STU0509,Pooja Shetty,Male,BCA,3,Computer Networks,2026,94.8,17,75,100,Pass,A,75.0
+STU0510,Sneha Mishra,Female,BBA,2,Marketing,2025,92.6,16,66,100,Pass,B,66.0
+STU0511,Meera Kumar,Female,MBA,6,Financial Management,2026,71.4,18,57,100,Pass,C,57.0
+STU0512,Aditya Shetty,Male,B.Com,1,Business Law,2025,88.5,16,59,100,Pass,C,59.0
+STU0513,Kiran Shetty,Male,BBA,1,Business Communication,2025,80.3,12,67,100,Pass,B,67.0
+STU0514,Aarav Sharma,Male,BBA,5,Principles of Management,2025,82.7,16,79,100,Pass,A,79.0
+STU0515,Divya Joshi,Female,BBA,6,Marketing,2026,77.7,18,78,100,Pass,A,78.0
+STU0516,Rohan Kumar,Female,B.Com,5,Business Law,2026,75.1,17,68,100,Pass,B,68.0
+STU0517,Sanjay Pawar,Male,B.Com,5,Financial Accounting,2026,80.3,20,65,100,Pass,B,65.0
+STU0518,Sanjay Naik,Male,B.Com,5,Corporate Accounting,2026,76.4,19,81,100,Pass,A+,81.0
+STU0519,Aditya Patil,Female,B.Com,6,Corporate Accounting,2024,63.1,18,58,100,Pass,C,58.0
+STU0520,Sanjay Reddy,Male,BBA,2,Principles of Management,2024,62.6,18,70,100,Pass,A,70.0
+STU0521,Nisha Patil,Male,MBA,5,Management Concepts,2026,100.0,18,67,100,Pass,B,67.0
+STU0522,Kiran Shetty,Female,BCA,2,Programming in C,2025,88.1,18,60,100,Pass,B,60.0
+STU0523,Priya Pawar,Male,B.Com,4,Business Law,2024,73.9,18,57,100,Pass,C,57.0
+STU0524,Divya Naik,Female,B.Com,5,Business Economics,2025,78.7,13,64,100,Pass,B,64.0
+STU0525,Divya Sharma,Female,B.Com,5,Taxation,2025,75.3,17,84,100,Pass,A+,84.0
+STU0526,Rahul Desai,Male,MBA,3,Marketing Management,2026,85.1,20,63,100,Pass,B,63.0
+STU0527,Vikram Gowda,Female,B.Com,3,Taxation,2024,77.6,17,85,100,Pass,A+,85.0
+STU0528,Rohan Pawar,Female,BBA,1,Entrepreneurship,2026,93.6,12,76,100,Pass,A,76.0
+STU0529,Sneha Desai,Male,MBA,3,Financial Management,2026,69.5,16,51,100,Pass,C,51.0
+STU0530,Ananya Kulkarni,Female,BCA,4,Web Technology,2025,72.3,13,56,100,Pass,C,56.0
+STU0531,Rahul Naik,Female,MBA,6,Financial Management,2026,95.2,12,71,100,Pass,A,71.0
+STU0532,Priya Patil,Female,B.Com,6,Taxation,2024,74.0,19,93,100,Pass,O,93.0
+STU0533,Pooja Joshi,Male,BCA,4,Web Technology,2025,85.1,10,47,100,Pass,P,47.0
+STU0534,Arjun Joshi,Female,BCA,2,Web Technology,2026,97.3,16,67,100,Pass,B,67.0
+STU0535,Kavya Naik,Male,BCA,1,Computer Networks,2026,88.1,16,67,100,Pass,B,67.0
+STU0536,Aditya Sharma,Female,MBA,5,Financial Management,2025,99.9,25,78,100,Pass,A,78.0
+STU0537,Aditya Pawar,Female,B.Com,1,Corporate Accounting,2025,74.6,19,78,100,Pass,A,78.0
+STU0538,Meera Mishra,Female,BCA,5,Programming in C,2024,84.2,16,71,100,Pass,A,71.0
+STU0539,Kavya Kumar,Male,BBA,1,Marketing,2026,70.5,17,55,100,Pass,C,55.0
+STU0540,Priya Shetty,Male,B.Com,6,Financial Accounting,2025,79.1,17,61,100,Pass,B,61.0
+STU0541,Sanjay Pawar,Male,BBA,4,HRM,2024,98.6,17,66,100,Pass,B,66.0
+STU0542,Sanjay Patil,Male,BBA,5,Business Communication,2024,76.7,17,56,100,Pass,C,56.0
+STU0543,Priya Sharma,Male,BCA,2,Programming in C,2025,100.0,15,77,100,Pass,A,77.0
+STU0544,Rohan Patil,Male,B.Com,2,Business Law,2025,54.1,15,72,100,Pass,A,72.0
+STU0545,Rohan Desai,Female,B.Com,1,Corporate Accounting,2026,86.6,11,63,100,Pass,B,63.0
+STU0546,Meera Reddy,Female,B.Com,6,Corporate Accounting,2025,74.7,15,88,100,Pass,A+,88.0
+STU0547,Aditya Sharma,Male,MBA,3,Financial Management,2024,82.0,22,71,100,Pass,A,71.0
+STU0548,Aditya Joshi,Female,B.Com,6,Corporate Accounting,2024,86.1,16,72,100,Pass,A,72.0
+STU0549,Meera Patil,Female,BCA,2,Database Management,2024,74.1,12,67,100,Pass,B,67.0
+STU0550,Aarav Joshi,Male,B.Com,5,Taxation,2024,88.3,22,46,100,Pass,P,46.0
+STU0551,Aditya Kumar,Female,B.Com,3,Business Economics,2025,83.7,16,62,100,Pass,B,62.0
+STU0552,Meera Pawar,Male,BBA,3,Business Communication,2026,75.8,13,71,100,Pass,A,71.0
+STU0553,Divya Mishra,Female,BBA,2,Marketing,2025,83.0,13,49,100,Pass,P,49.0
+STU0554,Sneha Naik,Other,BBA,2,Entrepreneurship,2024,85.9,15,73,100,Pass,A,73.0
+STU0555,Ananya Naik,Male,MBA,6,Financial Management,2024,80.5,11,77,100,Pass,A,77.0
+STU0556,Divya Kulkarni,Male,BCA,3,Web Technology,2025,65.3,15,62,100,Pass,B,62.0
+STU0557,Nisha Kumar,Other,BCA,2,Programming in C,2024,89.9,15,64,100,Pass,B,64.0
+STU0558,Ananya Mishra,Female,B.Com,1,Business Economics,2025,70.2,13,53,100,Pass,C,53.0
+STU0559,Nisha Kulkarni,Male,BCA,5,Computer Networks,2025,81.5,14,61,100,Pass,B,61.0
+STU0560,Priya Reddy,Female,BCA,5,Computer Networks,2025,81.4,20,45,100,Pass,P,45.0
+STU0561,Sanjay Kumar,Male,BCA,6,Database Management,2025,95.6,17,74,100,Pass,A,74.0
+STU0562,Aditya Reddy,Male,BCA,6,Python,2025,71.0,17,74,100,Pass,A,74.0
+STU0563,Sanjay Sharma,Female,BBA,1,Principles of Management,2026,87.8,22,74,100,Pass,A,74.0
+STU0564,Rahul Shetty,Female,BBA,1,Marketing,2024,85.7,16,40,100,Pass,P,40.0
+STU0565,Nisha Mishra,Male,BCA,2,Programming in C,2024,97.4,14,71,100,Pass,A,71.0
+STU0566,Ananya Patil,Male,BCA,4,Web Technology,2026,75.2,14,62,100,Pass,B,62.0
+STU0567,Nisha Patil,Female,B.Com,4,Business Law,2026,92.8,16,77,100,Pass,A,77.0
+STU0568,Aditya Shetty,Male,B.Com,2,Taxation,2026,100.0,14,83,100,Pass,A+,83.0
+STU0569,Ananya Naik,Male,MBA,5,Human Resources,2024,84.4,17,67,100,Pass,B,67.0
+STU0570,Nisha Desai,Female,BBA,6,HRM,2025,86.7,21,64,100,Pass,B,64.0
+STU0571,Sneha Shetty,Female,BBA,3,HRM,2026,76.7,17,38,100,Pass,P,38.0
+STU0572,Ananya Shetty,Female,B.Com,5,Financial Accounting,2025,74.3,18,87,100,Pass,A+,87.0
+STU0573,Vikram Kulkarni,Male,B.Com,4,Financial Accounting,2026,96.0,16,61,100,Pass,B,61.0
+STU0574,Sneha Reddy,Female,MBA,4,Management Concepts,2025,70.4,16,69,100,Pass,B,69.0
+STU0575,Rahul Kulkarni,Female,B.Com,5,Corporate Accounting,2024,74.3,19,84,100,Pass,A+,84.0
+STU0576,Divya Pawar,Female,B.Com,1,Business Law,2025,71.9,13,69,100,Pass,B,69.0
+STU0577,Kiran Kumar,Male,BBA,2,Entrepreneurship,2024,88.2,8,69,100,Pass,B,69.0
+STU0578,Rahul Sharma,Male,BCA,3,Programming in C,2025,74.4,21,70,100,Pass,A,70.0
+STU0579,Nisha Reddy,Male,BCA,6,Database Management,2024,89.1,17,59,100,Pass,C,59.0
+STU0580,Sneha Shetty,Other,B.Com,3,Financial Accounting,2025,89.1,16,75,100,Pass,A,75.0
+STU0581,Divya Kulkarni,Male,B.Com,2,Business Law,2026,93.5,13,75,100,Pass,A,75.0
+STU0582,Sanjay Mishra,Male,BBA,3,HRM,2025,83.6,15,85,100,Pass,A+,85.0
+STU0583,Rohan Desai,Female,BBA,6,Marketing,2025,80.0,21,78,100,Pass,A,78.0
+STU0584,Ananya Kulkarni,Female,BCA,3,Database Management,2025,91.6,17,65,100,Pass,B,65.0
+STU0585,Pooja Naik,Female,BBA,3,Principles of Management,2025,88.1,17,67,100,Pass,B,67.0
+STU0586,Arjun Kumar,Female,BCA,2,Database Management,2024,100.0,14,66,100,Pass,B,66.0
+STU0587,Vikram Naik,Female,MBA,3,Human Resources,2024,88.5,16,54,100,Pass,C,54.0
+STU0588,Meera Naik,Male,BCA,3,Database Management,2024,90.7,13,60,100,Pass,B,60.0
+STU0589,Priya Joshi,Female,B.Com,2,Business Law,2026,68.8,13,24,100,Fail,F,24.0
+STU0590,Nisha Joshi,Female,B.Com,6,Taxation,2025,81.8,13,67,100,Pass,B,67.0
+STU0591,Vikram Gowda,Female,BCA,1,Computer Networks,2025,92.9,15,75,100,Pass,A,75.0
+STU0592,Kiran Naik,Female,B.Com,5,Financial Accounting,2026,71.6,15,44,100,Pass,P,44.0
+STU0593,Divya Shetty,Female,MBA,2,Marketing Management,2026,90.7,14,93,100,Pass,O,93.0
+STU0594,Priya Kulkarni,Female,BBA,5,Principles of Management,2025,85.0,17,85,100,Pass,A+,85.0
+STU0595,Sneha Desai,Male,BCA,4,Python,2026,75.1,14,58,100,Pass,C,58.0
+STU0596,Priya Shetty,Male,BBA,5,Business Communication,2026,94.2,17,74,100,Pass,A,74.0
+STU0597,Sanjay Joshi,Male,BBA,1,Principles of Management,2025,93.9,18,70,100,Pass,A,70.0
+STU0598,Pooja Gowda,Male,BCA,3,Python,2026,86.6,14,64,100,Pass,B,64.0
+STU0599,Aditya Mishra,Female,BCA,1,Database Management,2024,75.6,19,87,100,Pass,A+,87.0
+STU0600,Divya Desai,Female,B.Com,5,Financial Accounting,2025,81.4,17,63,100,Pass,B,63.0

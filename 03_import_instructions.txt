@@ -1,0 +1,8 @@
+1. Open SSMS and connect to your SQL Server instance.
+2. Run 01_database_schema.sql.
+3. In Object Explorer, right-click StudentPerformanceDB > Tasks > Import Flat File.
+4. Select data/student_results.csv and import to dbo.StudentResults (or use the Import Data wizard).
+5. Verify column mappings and data types, then finish.
+6. Run 02_30_analysis_queries.sql. For procedures, execute CREATE OR ALTER statements, then test with:
+   EXEC dbo.usp_DepartmentPerformance @Department='BCA';
+   EXEC dbo.usp_SemesterResults @Semester=1;
